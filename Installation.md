@@ -2,7 +2,7 @@
 
 To simplify the installation process and manage different modded instances, it's highly recommended to use alternative launchers such as [CurseForge App,](https://www.curseforge.com/download/app) [Modrinth App,](https://modrinth.com/app) or [MultiMC.](https://multimc.org/#Download) These options are completely safe to download and free of any kind of viruses.
 
-Once you opened your desired launcher, you will need to add Crate Delight, Crate Delight: Croptopia, Croptopia, and Ephero Lib to your Minecraft instance.
+Once you opened your desired launcher, you will need to add **Crate Delight**, **Crate Delight: Croptopia**, **Croptopia**, and **Ephero Lib** to your Minecraft instance.
 
 ### Manual Installation
 
