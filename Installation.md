@@ -29,4 +29,4 @@ Please note that there is not an official version of Crate Delight: Croptopia fo
 
 ### Why is it unsafe to download mods from 9Minecraft?
 
-9Minecraft shares mod files on their own servers without getting permission from the original creators. This is risky because the files could be changed to include harmful code that might damage your computer. On the other hand, websites like CurseForge and Modrinth are the only official places to download More Delight. These sites check all files for viruses and malware, making them safe to use.
+9Minecraft shares mod files on their own servers without getting permission from the original creators. This is risky because the files could be changed to include harmful code that might damage your computer. On the other hand, websites like CurseForge and Modrinth are the only official places to download Crate Delight: Croptopia. These sites check all files for viruses and malware, making them safe to use.
